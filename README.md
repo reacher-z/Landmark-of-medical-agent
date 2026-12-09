@@ -763,6 +763,7 @@ We will try to keep this list updated. If you find any errors or any missed pape
 | [MALADE: orchestration of LLM-powered agents with retrieval augmented generation for pharmacovigilance](https://arxiv.org/abs/2408.01869) | [GitHub](https://github.com/jihyechoi77/malade) | 2024 |
 | [Medical AI Consensus: A Multi-Agent Framework for Radiology Report Generation and Evaluation](https://arxiv.org/abs/2509.17353) | Not Available | 2025 |
 | [PROFSA: SELF-SUPERVISED POCKET PRETRAINING VIA PROTEIN FRAGMENT-SURROUNDINGS ALIGN](https://arxiv.org/abs/2310.07229) | [GitHub](https://github.com/bowen-gao/ProFSA) | 2023 |
+| [MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning](https://arxiv.org/abs/2608.14015) | Not Available | 2026 |
 
 ### **1.5 Reasoning**
 
