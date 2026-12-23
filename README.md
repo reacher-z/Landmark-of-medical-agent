@@ -732,6 +732,7 @@ We will try to keep this list updated. If you find any errors or any missed pape
 | [Agentmd: Empowering language agents for risk prediction with large-scale clinical tool learning](https://arxiv.org/abs/2402.13225) | [GitHub](https://github.com/ncbi-nlp/Clinical-Tool-Learning) | 2025 |
 | [MoMA: A Mixture-of-Multimodal-Agents Architecture for Enhancing Clinical Prediction Modelling](https://arxiv.org/abs/2508.05492) | Not Available | 2025 |
 | [Multi-OphthaLingua: A Multilingual Benchmark for Assessing and Debiasing LLM Ophthalmological QA in {LMIC}s](https://arxiv.org/abs/2412.14304) | Not Available | 2025 |
+| [MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning](https://arxiv.org/abs/2608.14015) | Not Available | 2026 |
 
 ### **1.3 Memory**
 
